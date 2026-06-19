@@ -30,6 +30,14 @@ spaces of indent = Area A, 11 spaces = Area B.)
 
 ## 3. Run the example
 
+From the **root of the repo**, use the `run.sh` helper:
+
+```bash
+./run.sh 00-setup/hello.cob
+```
+
+Or compile manually if you want to see the steps:
+
 ```bash
 cd 00-setup
 cobc -x hello.cob -o hello
